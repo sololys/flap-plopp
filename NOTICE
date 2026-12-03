@@ -1,0 +1,20 @@
+NOTICE AND PATENT / HARDWARE SCOPE BOUNDARY
+===========================================
+
+Repository : https://github.com/sololys/flap-plopp
+Copyright  : Copyright (c) 2026 Marius Egerhei Torjusen (ORCID: 0009-0006-0431-6637)
+State      : GitHub Game Off 2026 Entry & L1 Verification Kernels (0.00 V DC)
+
+1. Scope of MIT License
+-----------------------
+The procedural Godot game scripts and standalone educational L1 verification
+examples delivered in this repository constitute "the Software" under `LICENSE`
+(`INSPIRED_BY != IMPLEMENTS != PROVES`, `PHYSICAL_AUTHORITY = NONE`).
+
+2. Zero Patent, Industrial Hardware, or Trademark Grant
+-------------------------------------------------------
+Physical L2/L3 actuators, private Ring II industrial vaults, and subject matter
+covered by separate patent filings are outside this repository. Nothing herein
+grants, by implication, exhaustion, or estoppel, any patent license, commercial
+hardware implementation right, safety certification, or trademark right
+(`Sololys`, `ReismannPoint`, `0xABCDEF00`).
