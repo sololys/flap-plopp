@@ -88,7 +88,7 @@ make play
 
 Beneath the cozy puffin arcade runs a rock-solid, zero-float deterministic architecture built around four fail-closed laws (`INSPIRED_BY != IMPLEMENTS != PROVES`):
 
-1. 🔄 **$T(T(s)) = s$ (Sky ↔ Sea Involution):** Flip twice and return with zero residual; land inside the golden $\epsilon$-ring for a **Poincaré Return** bonus.
+1. 🔄 **$T(T(s)) = s$ (Sky ↔ Sea Involution):** Flip twice and return with zero residual; land inside the golden $\epsilon\text{-ring}$ for a **Poincaré Return** bonus.
 2. 🔥 **$C(t) < R$ (Spark Ceiling):** Every flap and second raises spark load $C(t)$ toward ceiling $R = 100$. Stars, pearls, clean flips, and `HOLD` keep you cool.
 3. 💛 **`HOLD` (Safe Waiting Room, `11.2 Hz` Pulse):** `H` pauses the world at `0.00 V` and cools $C(t)$ gently — elapsed time alone **never** opens `HOLD` without explicit player input.
 4. ⚡ **`KILL` (Discrete `0.00 V` Cutoff):** Bonking an obstacle or hitting $C(t) \ge R$ triggers an instant `KILL` cutoff, appends the event to the witness log (never erased on retry), and lets you retry the current chapter cleanly.
