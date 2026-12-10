@@ -104,7 +104,7 @@ Beneath the cozy puffin arcade runs a rock-solid, zero-float deterministic archi
 | 🔌 **SystemVerilog RTL** | [`rtl/lih_sluse_gate.sv`](rtl/lih_sluse_gate.sv), [`rtl/ky_kora_sluse.sv`](rtl/ky_kora_sluse.sv) | `iverilog -g2012` + `vvp` (`7/7` LiH + `7/7` KORA latched-`KILL` parity) |
 | 🐍 **Python Phase-Mirror v0.1** | [`python/phase_mirror.py`](python/phase_mirror.py) | `6/6` zero-float HPIS scenarios, deterministic SHA-256 ledger & tamper detection |
 
-Aligned with [omega-gate-qnx](https://github.com/sololys/omega-gate-qnx) and Zenodo DOIs [`10.5281/zenodo.23244129`](https://doi.org/10.5281/zenodo.23244129) & [`10.5281/zenodo.23244425`](https://doi.org/10.5281/zenodo.23244425).
+Aligned with `omega-gate-qnx` ([`MONOLITH XIV` seal in `monolitt`](https://github.com/sololys/monolitt)) and Zenodo DOIs [`10.5281/zenodo.23244129`](https://doi.org/10.5281/zenodo.23244129) & [`10.5281/zenodo.23244425`](https://doi.org/10.5281/zenodo.23244425).
 
 </details>
 
