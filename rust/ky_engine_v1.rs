@@ -79,17 +79,41 @@ pub struct RawInput {
     pub irreversible_flag: bool, // !
 }
 
+// ============================================================================
+// SEGL OG SPRÅKMERKE (2026-12-19): Å er kanonisk revisjonssegl, # er foreldet alias.
+// ============================================================================
+
+/// Revisjonssegl: `#` (foreldet alias), U+00C5, Angstrom U+212B og A + U+030A.
+pub fn has_audit_seal(s: &str) -> bool {
+    s.contains('#') || s.contains('\u{00C5}') || s.contains('\u{212B}') || s.contains("A\u{030A}")
+}
+
+/// Språkmerke: U+27E6 AR U+27E7 (admitted reality) godtas og fjernes. Alle andre merker er fremmede språk
+/// og avvises. Umerkede kommandoer godtas som før.
+pub fn ky_lang_gate(s: &str) -> Option<&str> {
+    if let Some(rest) = s.strip_prefix("\u{27E6}AR\u{27E7}") {
+        return Some(rest.trim_start());
+    }
+    if s.starts_with('\u{27E6}') {
+        return None;
+    }
+    Some(s)
+}
+
 pub struct Parser;
 
 impl Parser {
     /// Parser en KY-streng: f.eks. "object:light_bridge | anchored | audit_signed # ! ▶"
     pub fn parse(object_id: u64, input: &str) -> Result<RawInput, FailureCode> {
-        let trimmed = input.trim();
+        let trimmed = match ky_lang_gate(input.trim()) {
+            Some(t) => t,
+            None => return Err(FailureCode::SyntaxError),
+        };
         if trimmed.is_empty() {
             return Err(FailureCode::SyntaxError);
         }
 
-        let audit_flag = trimmed.contains('#');
+        let audit_flag = has_audit_seal(trimmed);
         let irreversible_flag = trimmed.contains('!');
         let execute_flag = trimmed.contains('▶');
 
